@@ -1,0 +1,32 @@
+@TodoApi_HostAddress = http://localhost:5077
+
+### Create a todo
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name": "walk dog",
+  "isComplete": true
+}
+
+### Get all todos
+GET {{TodoApi_HostAddress}}/todoitems
+
+### Get completed todos
+GET {{TodoApi_HostAddress}}/todoitems/complete
+
+### Get todo by id
+GET {{TodoApi_HostAddress}}/todoitems/1
+
+### Update todo
+PUT {{TodoApi_HostAddress}}/todoitems/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "feed fish",
+  "isComplete": false
+}
+
+### Delete todo
+DELETE {{TodoApi_HostAddress}}/todoitems/1
